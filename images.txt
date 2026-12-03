@@ -1,2 +1,2 @@
 ##--platform=linux/arm64 mysql:8.4.13
-redis:8.2.11
+quay.io/ascend/vllm-ascend:v0.32
